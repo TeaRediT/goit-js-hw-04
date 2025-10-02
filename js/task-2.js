@@ -4,7 +4,7 @@ function calcAverageCalories(days) {
     caloriesTotal += day.calories;
   }
 
-  return caloriesTotal / 7;
+  return days.length > 0 ? caloriesTotal / days.length : 0;
 }
 
 console.log(
